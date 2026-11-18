@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 i=1
 with open('full_test.txt', 'r', encoding ="utf8") as istr:
     with open('test1.txt', 'w') as ostr:
